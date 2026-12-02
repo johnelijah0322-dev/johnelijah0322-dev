@@ -7,7 +7,7 @@ I am a BS Information Technology student at New Era University with a flair for 
 ## Education
 
 **BS Information Technology**  
-New Era University | 2021–Present
+New Era University | 2025–Present
 
 ## Certifications
 
